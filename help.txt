@@ -1,0 +1,4 @@
+Discounts, Promotions, and Loyalty Points
+
+
+il manque index pour toutes les enregistrement et les factures plus les avoir lié , et ajouter aussi un hitrorique de rembourssement sur client 
